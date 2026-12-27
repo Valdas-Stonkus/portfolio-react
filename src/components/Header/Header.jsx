@@ -9,7 +9,7 @@ const Header = () => (
         <Stack direction="row" justifyContent="space-between">
             <Typography variant="h2" sx={{ fontSize: '36px', fontWeight: 'bold', letterSpacing: '-4px' }}>VS</Typography>
             <Stack direction="row" alignItems="center" spacing={1}>
-                <IconButton aria-label="Github repository icon" href="https://github.com/MrStonkus" target="_blank" rel="noopener">
+                <IconButton aria-label="Github repository icon" href="https://github.com/Valdas-Stonkus" target="_blank" rel="noopener">
                     <GitHubIcon />
                 </IconButton>
                 <IconButton aria-label="LinkedIn icon" href="https://www.linkedin.com/in/mrstonkus/" target="_blank" rel="noopener">

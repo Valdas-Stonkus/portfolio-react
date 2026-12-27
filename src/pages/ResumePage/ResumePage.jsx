@@ -31,7 +31,7 @@ const ResumePage = ({ isActive, isFocusOnContacts }) => (
                 </div>
                 <div className="portfolio-resume-page__no-link portfolio-resume-page__gap1">
                     <FaGithub />
-                    <a href="http://github.com/MrStonkus" target="_blank" rel="noreferrer" alt="Github">github.com/MrStonkus</a>
+                    <a href="http://github.com/Valdas-Stonkus" target="_blank" rel="noreferrer" alt="Github">github.com/Valdas-Stonkus</a>
                 </div>
                 <div className="portfolio-resume-page__no-link portfolio-resume-page__gap1">
                     <FaLinkedin />
