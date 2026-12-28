@@ -5,19 +5,13 @@ import DialogActions from '@mui/material/DialogActions'
 import DialogContent from '@mui/material/DialogContent'
 import DialogContentText from '@mui/material/DialogContentText'
 import DialogTitle from '@mui/material/DialogTitle'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import RemoveRedEyeIcon from '@mui/icons-material/RemoveRedEye'
 import GitHubIcon from '@mui/icons-material/GitHub'
 import Images from './Images'
 import Tags from '../Tags/Tags'
 
 const Preview = ({ project, show, setShow }) => {
-    const [scroll, setScroll] = useState('paper')
-
-    const handleClickOpen = (scrollType) => () => {
-        setShow(true)
-        setScroll(scrollType)
-    }
     const handleClose = () => setShow(false)
     const descriptionElementRef = useRef(null)
 
@@ -34,18 +28,16 @@ const Preview = ({ project, show, setShow }) => {
 
     return (
         <div>
-            <Button onClick={handleClickOpen('paper')}>scroll=paper</Button>
-            <Button onClick={handleClickOpen('body')}>scroll=body</Button>
             <Dialog
                 open={show}
                 onClose={handleClose}
-                scroll={scroll}
+                scroll="paper"
                 aria-labelledby="scroll-dialog-title"
                 aria-describedby="scroll-dialog-description"
                 maxWidth="md"
             >
                 <DialogTitle id="scroll-dialog-title">{project.title}</DialogTitle>
-                <DialogContent dividers={scroll === 'paper'}>
+                <DialogContent dividers>
                     <DialogContentText
                         id="scroll-dialog-description"
                         ref={descriptionElementRef}
