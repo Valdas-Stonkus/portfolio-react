@@ -49,6 +49,16 @@ export const skillItems = [
 
 export const experiences = [
     {
+        dates: '2023-2025',
+        title: 'Full-Stack Developer',
+        institution: '"UAB iTree Lietuva"',
+        experienceDetails: [
+            'Building interactive questionnaires with SurveyJS for projects of the National Paying Agency and the Central Electoral Commission of Lithuania',
+            'Developing the frontend logic of the questionnaires in JavaScript',
+            'Integrating the questionnaires with the Java backend, including database queries that prefill them with data and save the submitted answers'
+        ]
+    },
+    {
         dates: '2022-2023',
         title: 'Junior Developer',
         institution: '"Reaching For Zero"',
