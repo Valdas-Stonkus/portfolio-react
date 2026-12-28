@@ -15,7 +15,7 @@ import {
 } from 'react-icons/si'
 
 /* eslint-disable max-len */
-export const aboutMeText = 'I am a dedicated front-end developer with a passion for creating visually appealing web applications. I have experience in HTML, CSS, JavaScript, TypeScript, and ReactJS, which I gained while working on a commercial project after completing my studies at the Baltic Technology Institute. During this project, I was responsible for the front-end development and worked collaboratively with a team to create responsive designs and React components.'
+export const aboutMeText = 'I am a dedicated front-end developer with a passion for creating visually appealing web applications. I have 4 years of experience in web development, working with JavaScript, TypeScript, ReactJS, and Java on commercial projects, including questionnaires for Lithuanian public institutions. I have worked collaboratively with teams to create responsive designs and React components.'
 
 export const studies = [
     {
