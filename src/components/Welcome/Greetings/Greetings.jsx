@@ -22,7 +22,7 @@ const Greetings = ({ homePageContext }) => {
                     Most of my life I have been interested in programming and making small projects for myself. Until one day I decided to become a real programmer.
                 </p>
                 <p>
-                    Today I have more than 2 years of experience in ReactJs programming. I am interested in new projects and looking for new opportunities.
+                    Today I have 4 years of experience in web development, working with JavaScript, ReactJS, and Java. I am interested in new projects and looking for new opportunities.
                 </p>
             </Typography>
             <Stack direction="row" spacing={2} mt={2} justifyContent="center">
