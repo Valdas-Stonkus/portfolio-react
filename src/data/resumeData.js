@@ -25,7 +25,7 @@ export const studies = [
     },
     {
         dates: '2000-2005',
-        title: 'Bachelor of Economic',
+        title: 'Bachelor of Economics',
         institution: '"University of Šiauliai"'
     }
 ]
