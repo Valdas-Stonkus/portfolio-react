@@ -19,10 +19,11 @@ const Greetings = ({ homePageContext }) => {
             </Typography>
             <Typography variant="h5" component="h5" mt={2} sx={{ fontSize: '1rem' }}>
                 <p>
-                    Most of my life I have been interested in programming and making small projects for myself. Until one day I decided to become a real programmer.
+                    I build web applications with JavaScript, React and TypeScript and connect them to back-end systems.
+                    Most recently, at iTree Lietuva, I developed interactive questionnaires for the National Paying Agency and the Central Electoral Commission.
                 </p>
                 <p>
-                    Today I have 4 years of experience in web development, working with JavaScript, ReactJS, and Java. I am interested in new projects and looking for new opportunities.
+                    Before programming, I spent more than 15 years managing projects and clients, so I understand the business side too.
                 </p>
             </Typography>
             <Stack direction="row" spacing={2} mt={2} justifyContent="center">

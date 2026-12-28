@@ -15,7 +15,7 @@ import {
 } from 'react-icons/si'
 
 /* eslint-disable max-len */
-export const aboutMeText = 'I am a dedicated front-end developer with a passion for creating visually appealing web applications. I have 4 years of experience in web development, working with JavaScript, TypeScript, ReactJS, and Java on commercial projects, including questionnaires for Lithuanian public institutions. I have worked collaboratively with teams to create responsive designs and React components.'
+export const aboutMeText = 'I am a web developer with 4 years of experience. I work mainly on the front end, but I am comfortable with Java and Node.js back ends and database queries. My years as a project manager taught me to clarify requirements, keep deadlines and speak the client\'s language.'
 
 export const studies = [
     {
@@ -53,9 +53,9 @@ export const experiences = [
         title: 'Full-Stack Developer',
         institution: '"UAB iTree Lietuva"',
         experienceDetails: [
-            'Building interactive questionnaires with SurveyJS for projects of the National Paying Agency and the Central Electoral Commission of Lithuania',
-            'Developing the frontend logic of the questionnaires in JavaScript',
-            'Integrating the questionnaires with the Java backend, including database queries that prefill them with data and save the submitted answers'
+            'Built interactive questionnaires with SurveyJS for projects of the National Paying Agency and the Central Electoral Commission of Lithuania',
+            'Developed the front-end logic of the questionnaires in JavaScript',
+            'Integrated the questionnaires with the Java back end, including database queries that prefill them with data and save the submitted answers'
         ]
     },
     {
@@ -63,10 +63,10 @@ export const experiences = [
         title: 'Junior Developer',
         institution: '"Reaching For Zero"',
         experienceDetails: [
-            'Work on project - an online questionnaire with user and admin panels, tailored to the specific functionality required by the client\'s company',
-            'Creating the frontend part, using React components and programming languages such as JavaScript and TypeScript',
-            'Working as part of a team, utilizing Git and Github for file versioning',
-            'Utilizing CSS, SASS, and Bootstrap styling techniques. The design - responsive and suitable for both mobile and larger screens'
+            'Worked on an online questionnaire with user and admin panels, tailored to the client\'s requirements',
+            'Built the front end with React components, JavaScript and TypeScript',
+            'Worked in a team, using Git and GitHub for version control',
+            'Styled responsive layouts for mobile and desktop screens with CSS, SASS and Bootstrap'
         ]
     },
     {
@@ -74,11 +74,11 @@ export const experiences = [
         title: '',
         institution: 'Personal projects at www.stonkus.lt',
         experienceDetails: [
-            'Warfarin Dose Calendar - built with ReactJs, NodeJs, Bootstrap, and of course, all written in JavaScript',
-            'Portfolio website - was built with React, JavaScript, and Mui',
-            'Basketball Match Simulator - I made this one with vanilla JavaScript and NodeJs',
-            'Flights Crawler - the Python code which gets outbound flights from a real airline company website',
-            'Snake AI Turtle - I have an interest in machine learning, so I built the snake that learns by itself to eat a meal with Python'
+            'Warfarin Dose Calendar - a dose schedule app built with React, Node.js and Bootstrap',
+            'Portfolio website - built with React, JavaScript and MUI',
+            'Basketball Match Simulator - built with plain JavaScript and Node.js',
+            'Flights Crawler - a Python app that collects the cheapest flights from an airline website',
+            'Snake AI Turtle - a Python project in which a snake learns to find food through reinforcement learning'
 
         ]
     },
@@ -87,10 +87,10 @@ export const experiences = [
         title: 'Project manager',
         institution: '"UAB NIRLITA"',
         experienceDetails: [
-            'Designing of logistic warehouses, selection of equipment and installation',
-            'Maintaining business customer relationships',
-            'Developing and implementing projects, organizing employees',
-            'Organizing supply from foreign countries, participation in international trade fairs'
+            'Designed logistics warehouses, selected equipment and managed its installation',
+            'Maintained relationships with business customers',
+            'Developed and implemented projects and organized the work of employees',
+            'Organized supply from foreign countries and took part in international trade fairs'
         ]
     },
     {
@@ -98,9 +98,9 @@ export const experiences = [
         title: 'Manager',
         institution: '"UAB DIDMAX"',
         experienceDetails: [
-            'Wholesale trade of sports footwear',
-            'Organization of sports club activities and advertising campaigns',
-            'Working with business clients'
+            'Managed wholesale trade of sports footwear',
+            'Organized sports club activities and advertising campaigns',
+            'Worked with business clients'
         ]
     }
 ]
